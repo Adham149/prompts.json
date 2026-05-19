@@ -1,0 +1,95 @@
+{
+  "success": true,
+  "version": "1.0",
+  "prompts": [
+    {
+      "id": 1,
+      "title": "Football Ink Sketch Portrait",
+      "category": "Portrait",
+      "image": "https://i.postimg.cc/dttgRb8b/b443e711-fba0-4904-a319-8a12458c2185.jpg",
+      "prompt": "Use the uploaded photo as the main face reference. Preserve the exact facial structure, skin tone, beard shape, nose, eyes and expression from the reference image. A dramatic, high-impact portrait rendered in an expressive ink sketch and mixed-media illustration style, using the uploaded image for exact facial likeness and proportions. The man is shown in side profile, his presence intense and chaotic. His face and upper body are layered with cryptic handwritten text, symbols, and abstract glyphs related with football, partially wrapping around facial contours, suggesting inner turmoil and hidden meaning He wears exact same jersey from reference, heavily texture strokes, sharp angular linework, and vibrant ink creating a raw, rebellious visual energy. The illustration bold and experimental, blending fine pen detail aggressive brush marks, splashes, and control. The background is a pale, aged parchment tone grain, faded paper texture, delicate linework, ink stains evoking an old manuscript or forgotten notes. High contrast, expressive composition, artistic with precision, editorial art meets conceptual illustration, intense, and emotionally charged. 4:5 AR",
+      "tags": [
+        "football",
+        "ink",
+        "portrait",
+        "editorial"
+      ],
+      "likes": 1200
+    },
+
+    {
+      "id": 2,
+      "title": "Absurd Claymation Style",
+      "category": "Clay",
+      "image": "https://i.postimg.cc/QNWJ20h4/photo-5789697773249695343-y.jpg",
+      "prompt": "Strict Composition & Absurdist Claymation Transfer: A high-detail 3D reimagining that preserves the EXACT spatial layout, object positioning, and structural composition of the provided reference image. Do not move or remove elements; transform them into a grotesque, humorous clay world. Style: Extreme Aardman-inspired caricature with an absurdist twist. Subjects feature wildly uneven proportions: noodle-like rubbery limbs, bulging ping-pong ball eyes looking in slightly different directions, massive toothy grins with oversized chiclet teeth and visible pink gums. Every character must look hilariously startled or over enthusiastic. Everything is rendered as heavy matte plasticine with wonky geometry and hand sculpted imperfections. Deep thumbprints, fingernail scratches, rough seams, dust particles and messy clay textures. Maintain exact framing and perspective. Soft studio lighting, macro photography depth of field, cinematic stop motion aesthetic, 8k resolution.",
+      "tags": [
+        "clay",
+        "aardman",
+        "3d",
+        "funny"
+      ],
+      "likes": 980
+    },
+
+    {
+      "id": 3,
+      "title": "Persian Street Art Collage",
+      "category": "Collage",
+      "image": "https://i.postimg.cc/YS91bxXq/photo-5787445973436010047-y.jpg",
+      "prompt": "A photorealistic mixed-media collage portrait of a stylish Iranian woman with rich dark wavy hair partially covered by a modern artistic Persian-style scarf, rendered on raw corrugated cardboard in a contemporary Tehran street-art aesthetic. Built from layered torn cardboard pieces, old Persian newspaper fragments, handwritten Farsi typography, vintage Tehran posters, magazine cutouts, and urban cultural symbols. Hyper detailed realistic Persian facial features with expressive brown eyes and textured skin while visibly constructed from collage layers, paint splashes, stencil work and ripped textures. Persian text fragments such as شهر خاموش, نسل امروز and تهران integrated into composition. Contemporary Persian street art vibe, cinematic lighting, handcrafted collage depth, masterpiece quality.",
+      "tags": [
+        "persian",
+        "streetart",
+        "collage",
+        "tehran"
+      ],
+      "likes": 1450
+    },
+
+    {
+      "id": 4,
+      "title": "Qajar Mirror Hall Portrait",
+      "category": "Cinematic",
+      "image": "https://i.postimg.cc/Fspd8Lkr/photo-5773896098941439970-y.jpg",
+      "prompt": "Ultra realistic cinematic editorial portrait of a beautiful Persian woman standing inside an old Qajar-era mirror hall filled with intricate Iranian mirror mosaic reflections. Thousands of fragmented mirror pieces reflecting soft golden candlelight across the walls and ceiling. Elegant Persian geometry, antique chandeliers, faded turquoise details and aged textures create a dreamy luxurious atmosphere. Natural auburn wavy hair, minimal makeup and realistic Persian facial features. Black velvet dress with subtle Persian inspired tailoring. Foreground reflections and glass fragments partially passing through lens creating dreamy distortion and cinematic depth. Medium format camera, 85mm lens, shallow DOF, visible film grain, muted gold and turquoise palette, emotional introspective mood.",
+      "tags": [
+        "persian",
+        "mirror",
+        "luxury",
+        "editorial"
+      ],
+      "likes": 1730
+    },
+
+    {
+      "id": 5,
+      "title": "Vintage Tehran Cinema",
+      "category": "Editorial",
+      "image": "https://i.postimg.cc/cLjHGMxy/photo-5773896098941439966-y.jpg",
+      "prompt": "Ultra realistic cinematic portrait of a stylish Persian woman photographed inside an abandoned vintage Tehran cinema from the 1970s. Old Persian movie posters, dusty velvet seats, warm tungsten lights, faded Persian typography and subtle cigarette haze fill the atmosphere. The woman stands still while blurred silhouettes pass creating strong motion blur around her. Fitted black turtleneck and long dark coat with minimalist styling. Warm projector light illuminating soft auburn hair. Documentary realism mixed with luxury editorial photography. Fujifilm GFX100S, cinematic grain, analog bloom, nostalgic Iranian atmosphere.",
+      "tags": [
+        "cinema",
+        "tehran",
+        "nostalgic",
+        "fashion"
+      ],
+      "likes": 1340
+    },
+
+    {
+      "id": 6,
+      "title": "Football Doodle Poster",
+      "category": "Sports",
+      "image": "https://i.postimg.cc/gjSpqmjf/photo-5764643317751680643-y.jpg",
+      "prompt": "Create a playful doodle scribble style illustration poster featuring a soccer player named [PLAYER_NAME]. Show expressive close-up portrait and dynamic full body football action pose. Hand drawn doodle sketch aesthetic with marker strokes, sporty doodles, stars, arrows, crowns, soccer balls, motion lines, scribble textures and paint splashes. Add handwritten typography with player name, nickname, back number, club name and motivational phrases like WORK HARD, PLAY HARD, NO LIMITS and WINNER. Bright energetic sporty colors with layered chaotic sketchbook composition. Trendy social media style artwork, ultra detailed and highly expressive.",
+      "tags": [
+        "football",
+        "doodle",
+        "poster",
+        "sports"
+      ],
+      "likes": 2100
+    }
+  ]
+}
